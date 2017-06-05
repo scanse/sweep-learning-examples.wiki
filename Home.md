@@ -16,16 +16,11 @@ The goals of this documentation are:
     - File Structure
   - [[Namespacing & Module Pattern]]
     - Namespacing overview
+    - LineExtractionApp Modules
     - Namespacing Module Pattern
-  - LineExtractionApp Modules
-    - [Overview](https://github.com/scanse/sweep-learning-examples/wiki/LineExtractionApp-Module-Overview) 
-    - Module Details
-      - [[Data]]
-      - [[EventDispatcher]]
-      - [[Graphics]]
-      - [[Perception]]
-      - [[Plotting]]
-      - [[Processing]]
-      - [[Utils]]
+  - [[Line Extraction]]
+    - Pre-Processing
+    - Line Extraction
+    - Post-Processing
   - [[Miscellaneous]]
     - Enums
