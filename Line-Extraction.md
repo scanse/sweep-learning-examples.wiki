@@ -1,0 +1,47 @@
+## Pre-Processing
+
+A few outliers in a data set can reduce the effectiveness of a line extraction algorithm. Often, pre-processing the data before extracting lines can yield better results. Too much processing and you risk distorting the data set such that the results aren't true to the underlying data. This will always be a balancing act. 
+
+There are countless complex data processing techniques, but we'll keep things simple for this example. We will apply a median filter to the distance variable of the sensor readings, to help smooth the data and remove obvious outliers. 
+
+### 1D Median Filter
+
+We'll apply a `1D Median Filter` to the sensor readings of each scan before running our line extraction algorithm. We call the filter `1D` (1 dimensional) because we apply it to only 1 dimension of the data. Each sensor reading has a few attributes or "dimensions", including distance, azimuth & signal strength. The dimension we'll be filtering is the distance attribute of each sensor reading.
+
+You can think of a `1D Median Filter` as a small window that slides over an array of values, stopping at each element to consider how it looks compared to its neighbors. If it is drastically different than its neighbors, we smooth the value to look more in-line with its neighbors. The basic process works like this:
+ - slide the window such that it is centered over-top of an element (call this `elemX`)
+ - consider the values (distance measurement) of all the elements visible in the window
+ - calculate the [median](https://en.wikipedia.org/wiki/Median) distance value among the visible elements in the window
+ - replace the distance value of `elemX` with the median value calculated previously
+
+The `LineExtractionApp.Processing.Filtering` sub-module provides a method called `medianFilter1D` which applies a 1D median filter to an array of sensor reading objects. 
+
+```javascript
+const _FILTERING = LineExtractionApp.Processing.Filtering;
+let sensorReadings = ...
+let filteredReadings = _FILTERING.medianFilter1D(sensorReadings);
+```
+
+By default this method will use the filter parameter values defined in `LineExtractionApp.Processing.Filtering.FilterParameterDefaults`. Optionally, you can provide a set of parameters to the method `medianFilter1D` like so:
+
+```javascript
+const _FILTERING = LineExtractionApp.Processing.Filtering;
+let sensorReadings = ...
+let filterParams = {
+	bPadBoundaries: false, // True-> assume discontiguous readings, False-> assume contiguous readings
+	windowSize: 3
+};
+let filteredReadings = _FILTERING.medianFilter1D(sensorReadings, filterParams);
+```
+
+- `windowSize`: Size of sliding filter window. Larger values will smooth the data, but lose detail. Should be odd and >= 3.
+- `bPadBoundaries`: Whether or not to pad the limits of the sensor reading array with the first and last readings. If true, the sliding filter window will be padded with the elements near the boundaries when the window is not completely overlapping the array. If false, the sliding filter window will wrap around to the other end of the array assuming that there is no boundary and that the sensor readings are contiguous. For a complete 360 degree scan, this should be false.
+
+---
+
+## Line-Extraction
+
+---
+
+## Post-Processing
+
