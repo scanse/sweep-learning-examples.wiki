@@ -20,3 +20,12 @@ The following outline summarizes the various modules that comprise the LineExtra
   - Point 2D Utils *[module]*: operations with basic 2D Cartesian point objects
   - Sensor Reading Utils *[module]*: operations with sensor reading objects.
   - Filtering *[module]*: assist in filtering 2D lidar data
+
+---
+
+### File Structure:
+- `js`: the source code for the application
+  - `components/`: 
+    - `example-module-X.js`: the implementation for hypothetical moduleX
+    - ...
+  - `namespace.js`: defines the application namespace + structure of components/modules
