@@ -48,7 +48,11 @@ let filteredReadings = _FILTERING.medianFilter1D(sensorReadings, filterParams);
 
 ## Line Extraction
 
-There are many techniques for line extraction, but we'll be focusing on a simple and fast method called the `Split Merge` algorithm.
+There are many techniques for line extraction. For a simple comparison of various techniques, check out the article *A comparison of line extraction algorithms using 2D laser rangefinder for indoor mobile robotics* by Viet Nguyen published in 2005.
+
+We'll be focusing on a simple and fast method called the `Split Merge` algorithm. For some basic basic pseudo code and a few helpful images, check out these helpful slide decks: [here](https://www.cs.princeton.edu/courses/archive/fall11/cos495/COS495-Lecture11-LineExtraction.pdf) and [here](http://ais.informatik.uni-freiburg.de/teaching/ss09/robotics/slides/feature_extraction.pdf)
+
+
 
 ---
 
