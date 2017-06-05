@@ -21,3 +21,6 @@ The example is designed to run in a web browser without requiring a server or an
 - `lib`: third party libraries
 - `style`: css helpers
 - `index.html`: the HTML page
+
+## Experimenting with Parameters
+The easiest way to explore the effects of various parameters is to tinker with them and visualize the effects. To alter the parameters used in the example, simply adjust the values specified in the `initLineExtractor()` method from the `LineExtractionApp.Visualizer` module. For descriptions of each parameter, see the section on [Line Extraction](https://github.com/scanse/sweep-learning-examples/wiki/Line-Extraction).
