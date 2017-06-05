@@ -1,7 +1,39 @@
 ### Namespacing Overview:
 JavaScript does not natively support namespacing or modules. Instead, everything simply exists in the global context. Not only does this make organizing and compartmentalizing code more difficult, it could lead to collisions between modules that share variable names. Maintaining unique variables is possible with smaller applications, but can be tedious as a project grows and relies upon other third-party scripts or packages. With bigger applications it is useful to implement a more robust method of avoiding potential collisions. There are many ways to implement namespacing in JavaScript. 
 
-See the section below for details on the chosen implementation.
+See the [Namespacing module pattern](namespacing-module-pattern) section below for details on the chosen implementation.
+
+---
+
+The following outline summarizes the various modules that comprise the LineExtractionApp application.
+
+
+### LineExtractionApp Modules:
+- **Utils** *[module]*: General utility classes/methods etc.
+  - Generic Helpers *[module]*:
+- **Event Dispatcher** *[module]*: Provides methods for subscribing/publishing events. 
+- **Data** *[module]*: assist in the instantiation and storage of various data point representations.
+  - Sensor Reading *[class]*: An individual data point reading from the sensor. Includes both polar and Cartesian representations.
+  - Scan File *[module]*: Read in data points from a json object
+  - Data Playback *[module]*: Controls the playback of scan data
+- **Perception** *[module]*: assist in perception tasks for 2D lidar scans
+  - Primitive Extraction *[module]*: extract primitives from scan data.
+    - Line Extractor *[class]*: extracts lines from a set of sensor readings
+    - Sensor Reading Pre-Processor *[class]*: 
+    - Line Post-Processor *[class]*: 
+- **Plotting** *[module]*: Structures relevant ot plotting 2D graphs of sensor data
+  - Graph Manager *[class]*: Manages the graphs which display data
+- **Processing** *[module]*: assist in processing 2D lidar data
+  - Point 2D Utils *[module]*: operations with basic 2D Cartesian point objects
+  - Sensor Reading Utils *[module]*: operations with sensor reading objects.
+  - Filtering *[module]*: assist in filtering 2D lidar data
+
+The file structure for these modules is as follows:
+- `js`: the source code for the application
+  - `components/`: 
+    - `example-module-X.js`: the implementation for hypothetical moduleX
+    - ...
+  - `namespace.js`: defines the application namespace + structure of components/modules
 
 ---
 
