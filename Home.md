@@ -11,6 +11,9 @@ The goals of this documentation are:
 ### Table of Contents:
 - Line Extraction
   - [[Quickstart]]
+    - Quickstart
+    - Compatibility
+    - File Structure
   - [[Structure + Module Overview]]
     - Namespacing overview
     - Namespacing Module Pattern
