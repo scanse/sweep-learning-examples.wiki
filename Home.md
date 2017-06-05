@@ -9,7 +9,7 @@ The goals of this documentation are:
 
 ---
 ### Table of Contents:
-- [[Line Extraction]]
+- Line Extraction
   - [[Quickstart]]
   - [[Structure + Module Overview]]
     - Namespacing overview
