@@ -2,7 +2,7 @@
 + Line Extraction
   + [[Quickstart]]
   + [[Namespacing & Module Pattern]]
-  + LineExtractionApp Modules
+  + Modules
     + [Overview](https://github.com/scanse/sweep-learning-examples/wiki/LineExtractionApp-Module-Overview) 
-    + Module Details
+    + Details
 + [[Miscellaneous]]
