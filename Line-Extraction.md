@@ -1,7 +1,7 @@
 #### Table of Contents
-- [Pre-Processing](pre-processing)
-- [Line Extraction](line-extraction)
-- [Post-Processing](post-processing)
+- [Pre-Processing](#pre-processing)
+- [Line Extraction](#line-extraction)
+- [Post-Processing](#post-processing)
 
 ## Pre-Processing
 
