@@ -14,7 +14,7 @@ The goals of this documentation are:
     - Quickstart
     - Compatibility
     - File Structure
-  - [[Namespacing & Module Pattern]]
+  - [[Modules & Namespacing]]
     - Namespacing overview
     - LineExtractionApp Modules
     - Namespacing Module Pattern
