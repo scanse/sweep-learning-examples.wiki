@@ -32,8 +32,6 @@ let filteredReadings = _FILTERING.medianFilter1D(sensorReadings);
 By default this method will use the filter parameter values defined in `LineExtractionApp.Processing.Filtering.FilterParameterDefaults`. Optionally, you can provide a set of parameters to the method `medianFilter1D` like so:
 
 ```javascript
-const _FILTERING = LineExtractionApp.Processing.Filtering;
-let sensorReadings = ...
 let filterParams = {
 	bPadBoundaries: false, // True-> assume discontiguous readings, False-> assume contiguous readings
 	windowSize: 3
@@ -52,6 +50,43 @@ There are many techniques for line extraction. For a simple comparison of variou
 
 We'll be focusing on a simple and fast method called the `Split Merge` algorithm. For some basic basic pseudo code and a few helpful images, check out these helpful slide decks: [here](https://www.cs.princeton.edu/courses/archive/fall11/cos495/COS495-Lecture11-LineExtraction.pdf) and [here](http://ais.informatik.uni-freiburg.de/teaching/ss09/robotics/slides/feature_extraction.pdf)
 
+The `LineExtractionApp.Perception.PrimitiveExtraction` sub-module provides a class `LineExtractor` which can be used to extract lines from a scan object. 
+
+```javascript
+const _EXTRACTION = LineExtractionApp.Perception.PrimitiveExtraction;
+let scan = ...
+
+let lineExtractor = new _EXTRACTION.LineExtractor();
+let extractedLines = lineExtractor.extractLines(scan);
+```
+
+By default this class will use the default pre-processor (for sensor readings) and post-processor (for lines) defined in the `LineExtractionApp.Perception.PrimitiveExtraction` module. Additionally, the line extraction parameters will default to those defined by `LineExtractionApp.Perception.PrimitiveExtraction.LineExtractorParameterDefaults`. Optionally, you can provide parameters for all of these things like so:
+
+```javascript
+// Create the actual line extractor
+let lineExtractor = new _EXTRACTION.LineExtractor(
+	// Line extraction method
+	_EXTRACTION.LineExtractionTechniqueEnum.SPLIT_MERGE,
+	// SPLIT-MERGE line extractor params
+	{
+		distanceThreshold: 20,
+		collinearityThreshold: 2000,
+		bUseIntermediateLineFitting: false
+	},
+	// Sensor Reading Pre-Processor Params
+	{
+		minRadius: 50,
+		filter: _FILTERING.FilterTechniqueEnum.MEDIAN_1D,
+		filterParams: _HELPERS.checkParams({}, _FILTERING.FilterParameterDefaults.MEDIAN_1D)
+	},
+	// Line Post-Processor Params
+	{
+		minSetSize: 5
+	}
+);
+```
+
+- `param`: 
 
 
 ---
