@@ -14,16 +14,18 @@ The goals of this documentation are:
     - Quickstart
     - Compatibility
     - File Structure
-  - [[Structure + Module Overview]]
+  - [[Namespacing & Module Pattern]]
     - Namespacing overview
     - Namespacing Module Pattern
   - LineExtractionApp Modules
-    - [[Data]]
-    - [[EventDispatcher]]
-    - [[Graphics]]
-    - [[Perception]]
-    - [[Plotting]]
-    - [[Processing]]
-    - [[Utils]]
+    - [[Overview]]
+    - Module Details
+      - [[Data]]
+      - [[EventDispatcher]]
+      - [[Graphics]]
+      - [[Perception]]
+      - [[Plotting]]
+      - [[Processing]]
+      - [[Utils]]
   - [[Miscellaneous]]
     - Enums
