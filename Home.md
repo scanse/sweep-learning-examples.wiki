@@ -8,19 +8,21 @@ The goals of this documentation are:
 * Provide clear simple example application that makes use of the provided code
 
 ---
-### Table of Contents:
-- Line Extraction
-  - [[Quickstart]]
-    - Quickstart
-    - Compatibility
-    - File Structure
-  - [[Modules & Namespacing]]
-    - Namespacing overview
-    - LineExtractionApp Modules
-    - Namespacing Module Pattern
-  - [[Line Extraction]]
-    - Pre-Processing
-    - Line Extraction
-    - Post-Processing
-  - [[Miscellaneous]]
-    - Enums
+## Table of Contents:
+
+### Line Extraction:
+
+- [[Quickstart]]
+  - Quickstart
+  - Compatibility
+  - File Structure
+- [[Modules & Namespacing]]
+  - Namespacing overview
+  - LineExtractionApp Modules
+  - Namespacing Module Pattern
+- [[Line Extraction]]
+  - Pre-Processing
+  - Line Extraction
+  - Post-Processing
+- [[Miscellaneous]]
+  - Enums
