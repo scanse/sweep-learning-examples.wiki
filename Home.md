@@ -18,7 +18,7 @@ The goals of this documentation are:
     - Namespacing overview
     - Namespacing Module Pattern
   - LineExtractionApp Modules
-    - [[Overview]]
+    - [Overview](https://github.com/scanse/sweep-learning-examples/wiki/LineExtractionApp-Module-Overview) 
     - Module Details
       - [[Data]]
       - [[EventDispatcher]]
