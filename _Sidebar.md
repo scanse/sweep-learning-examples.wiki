@@ -1,6 +1,6 @@
 + [[Home]]
 + Line Extraction
   + [[Quickstart]]
-  + [[Namespacing & Module Pattern]]
+  + [[Modules & Namespacing]]
   + [[Line Extraction]]
 + [[Miscellaneous]]
