@@ -1,6 +1,13 @@
+#### Table of Contents
+- [Pre-Processing](pre-processing)
+- [Line Extraction](line-extraction)
+- [Post-Processing](post-processing)
+
 ## Pre-Processing
 
 A few outliers in a data set can reduce the effectiveness of a line extraction algorithm. Often, pre-processing the data before extracting lines can yield better results. Too much processing and you risk distorting the data set such that the results aren't true to the underlying data. This will always be a balancing act. 
+
+The input data to the line extraction algorithm is a scan or a collection of sensor readings. Therefore, the pre-processor is concerned with a collection of sensor readings. 
 
 There are countless complex data processing techniques, but we'll keep things simple for this example. We will apply a median filter to the distance variable of the sensor readings, to help smooth the data and remove obvious outliers. 
 
@@ -39,9 +46,12 @@ let filteredReadings = _FILTERING.medianFilter1D(sensorReadings, filterParams);
 
 ---
 
-## Line-Extraction
+## Line Extraction
+
+There are many techniques for line extraction, but we'll be focusing on a simple and fast method called the `Split Merge` algorithm.
 
 ---
 
 ## Post-Processing
 
+The output of the line extraction algorithm is a collection of lines. We can refine our results by processing the output lines, merging some and discarding others.
