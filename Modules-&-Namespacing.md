@@ -62,7 +62,7 @@ ExampleApp.createNameSpace("ExampleApp.ModuleX");
 ...
 ```
 
-Example hypothetical `ModuleX for the ExampleApp:
+Example hypothetical `ModuleX` for the ExampleApp:
 ```javascript
 ExampleApp.ModuleX = function ( ) {
 	
